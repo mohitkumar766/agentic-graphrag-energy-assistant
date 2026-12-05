@@ -1,0 +1,14 @@
+.env
+
+__pycache__/
+*.pyc
+
+outputs/
+vector_store/
+graph_store/
+
+uploads/
+
+.vscode/
+
+.ipynb_checkpoints/
